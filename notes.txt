@@ -1,1 +1,3 @@
 git init as a starting point
+git add <file>
+git commit -m "your commit message"
